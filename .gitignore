@@ -1,0 +1,79 @@
+# -------------------------------
+# Miscellaneous
+# -------------------------------
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# -------------------------------
+# IDE / Editor
+# -------------------------------
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# -------------------------------
+# Flutter / Dart
+# -------------------------------
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# -------------------------------
+# Android
+# -------------------------------
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/app/*.keystore      # sensitive keystore files
+android/key.properties       # optional if storing local signing info
+android/local.properties     # local config for SDK paths
+
+# -------------------------------
+# iOS
+# -------------------------------
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/Flutter*.xcconfig
+ios/Runner/GoogleService-Info.plist
+
+# -------------------------------
+# MacOS
+# -------------------------------
+macos/Flutter/Flutter*.xcconfig
+macos/Runner.xcworkspace/
+macos/Pods/
+macos/Runner/GoogleService-Info.plist
+
+# -------------------------------
+# Windows / Linux
+# -------------------------------
+windows/runner/flutter_window.*
+windows/runner/flutter_assets/
+linux/flutter/generated_plugin_registrant.*
+
+# -------------------------------
+# Symbolication / Obfuscation
+# -------------------------------
+app.*.symbols
+app.*.map.json
+
+# -------------------------------
+# Lock / Temporary files
+# -------------------------------
+*.lock
